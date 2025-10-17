@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        box-sizing: border-box;
+        background-color: black;
+        }
+        #hogwarts-header {
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .product-item {
+            border: 1xp solid #ccc;
+            padding: 16px;
+            margin: 20px auto;
+            width: 300px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0, 1);
+        }
+        #change-button {
+            background-color: #c48b23;
+            color: white;
+            border: none;
+            padding: 10px 16px;
+            margin-top: 10px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+    </style>
+  </head>
+  <body>
+    <button id="change-button">Сменить тему</button>
+    <header>
+    <h1 id="hogwarts-header">Поступление в Хогвартс</h1>
+    </header>
+    <label for="персонаж">Имя персонажа:</label>
+    <form><input type="text" /></form>
+    <p>
+    <label for="персонаж">Вселенной принадлежит:</label><br>
+    <select name="персонаж">
+        <option value="game">Игра</option>
+        <option value="show">Сериал</option>
+        <option value="comic">Комикс</option>
+    </select>
+    </p>
+    <label for="персонаж">Главная способность:</label>
+    <form><input type="text" /></form>
+    </p>
+     <label for="персонаж">Описание персонажа:</label> <br>
+     <textarea name="" id=""></textarea>
+     </p>
+     <label for="персонаж">Живой или нет?</label> <br>
+     <label>
+        <input type="radio" name="answer" value="alive" />
+        Жив </label
+      ><br />
+ 
+      <label>
+        <input type="radio" name="answer" value="dead" />
+        Погиб </label
+      ><br />
+      </p>
+      <button type="submit">Сохранить анкету</button>
+    </form>
+  </body>
+</html>
